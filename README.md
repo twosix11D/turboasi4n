@@ -18,7 +18,7 @@ Rồi vào repo **TurboTV** và cài **TurboTV 1.17.29**.
 
 ## Tải trực tiếp file .deb
 
-[debs/com.bun.tubepro_1.17.29_iphoneos-arm.deb](debs/com.bun.tubepro_1.17.29_iphoneos-arm.deb) (3930254 byte, MD5 `2cc3c5cc5a15ecc75aaf7bd5266e905f`)
+[debs/com.bun.tubepro_1.17.29_iphoneos-arm.deb](debs/com.bun.tubepro_1.17.29_iphoneos-arm.deb) (3930274 byte, MD5 `b18b83217e448b1e49c8d5fe2abb9099`)
 
 Chép file .deb sang iPad rồi mở bằng Filza → Cài đặt → Respring.
 
