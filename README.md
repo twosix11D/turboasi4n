@@ -14,11 +14,11 @@ https://twosix11d.github.io/turboasi4n/
 - **Sileo:** Sources → dấu `+`, dán URL → Add Source, rồi Refresh.
 - **Zebra:** Sources → Add, dán URL → Add.
 
-Rồi vào repo **TurboTV** và cài **TurboTV 1.17.10**.
+Rồi vào repo **TurboTV** và cài **TurboTV 1.17.29**.
 
 ## Tải trực tiếp file .deb
 
-[debs/com.bun.tubepro_1.17.10_iphoneos-arm.deb](debs/com.bun.tubepro_1.17.10_iphoneos-arm.deb) (2979190 byte, MD5 `d61b63d6b82894f8a92b7a171b5f0a68`)
+[debs/com.bun.tubepro_1.17.29_iphoneos-arm.deb](debs/com.bun.tubepro_1.17.29_iphoneos-arm.deb) (3930254 byte, MD5 `2cc3c5cc5a15ecc75aaf7bd5266e905f`)
 
 Chép file .deb sang iPad rồi mở bằng Filza → Cài đặt → Respring.
 
@@ -28,9 +28,9 @@ Nếu cài bằng lệnh `dpkg -i` mà icon chưa hiện thì respring 1 lần.
 
 | Gói | Phiên bản | Có gì mới |
 |---|---|---|
-| com.bun.tubepro (TurboTV) | 1.17.10 | Hết xoay mãi không phát video; sửa lỗi cài đặt trên Cydia; icon app hiện lại trên màn hình chính sau khi cài; sửa nút răng cưa mất tác dụng; gợi ý video liên quan lên ngay dưới video; chống văng trên máy cũ 32-bit. |
+| com.bun.tubepro (TurboTV) | 1.17.29 | Gợi ý tìm kiếm; Shorts mượt hơn; tải video xem offline (không giới hạn dung lượng); mục Nhà phát triển + AI gọn vào 1 màn con; sheet Cài đặt phát theo theme sáng/tối; server mã PO token (1.17.27); đăng nhập QR + đồng bộ tài khoản (1.17.25); tab Shorts trở lại tab bar (1.17.28). |
 
-Các bản trước: 1.17.9 (sửa lỗi cài đặt trên Cydia; icon hiện lại trên màn hình chính sau khi cài); 1.17.8 (sửa nút răng cưa mất tác dụng; gợi ý video liên quan lên ngay dưới video; chống văng trên máy cũ 32-bit); 1.17.5 (sửa lỗi lúc xem được lúc báo lỗi; đăng nhập Google hết im lặng; menu phát, màn Cài đặt riêng, vuốt xuống thu nhỏ video, nhấn giữ phát nhanh 2x, Shorts tải nhanh hơn, mini player thẻ nổi); 1.17.4 (dùng được trên iPhone/iPod touch); 1.17.3 (sửa lỗi lúc xem được lúc báo lỗi; sửa phát nền im khi bấm Home); 1.17.2 (Back thu nhỏ mini player; lặp lại video; bấm Home tự vào hình trong hình); 1.17.1 (thêm mục ủng hộ); 1.17 (live 1080p, mở trang kênh, hẹn giờ tắt video, 10 ngôn ngữ).
+Các bản trước: 1.17.10 (hết xoay mãi không phát video; sửa lỗi cài đặt trên Cydia; icon app hiện lại trên màn hình chính sau khi cài; sửa nút răng cưa mất tác dụng; gợi ý video liên quan lên ngay dưới video; chống văng trên máy cũ 32-bit); 1.17.9 (sửa lỗi cài đặt trên Cydia; icon hiện lại trên màn hình chính sau khi cài); 1.17.8 (sửa nút răng cưa mất tác dụng; gợi ý video liên quan lên ngay dưới video; chống văng trên máy cũ 32-bit); 1.17.5 (sửa lỗi lúc xem được lúc báo lỗi; đăng nhập Google hết im lặng; menu phát, màn Cài đặt riêng, vuốt xuống thu nhỏ video, nhấn giữ phát nhanh 2x, Shorts tải nhanh hơn, mini player thẻ nổi); 1.17.4 (dùng được trên iPhone/iPod touch); 1.17.3 (sửa lỗi lúc xem được lúc báo lỗi; sửa phát nền im khi bấm Home); 1.17.2 (Back thu nhỏ mini player; lặp lại video; bấm Home tự vào hình trong hình); 1.17.1 (thêm mục ủng hộ); 1.17 (live 1080p, mở trang kênh, hẹn giờ tắt video, 10 ngôn ngữ).
 
 ## Tính năng chính
 
@@ -39,7 +39,7 @@ Các bản trước: 1.17.9 (sửa lỗi cài đặt trên Cydia; icon hiện l�
 - Mini player trong app + hình trong hình (PiP, iOS 9+)
 - Phát âm thanh dưới nền, hẹn giờ tắt 15–90 phút
 - Lặp lại video, lịch sử xem (mở lại đúng vị trí)
-- 4 theme, 10 ngôn ngữ, đăng nhập Google
+- 11 theme, 10 ngôn ngữ, đăng nhập Google
 
 ## Ủng hộ / Donate
 
@@ -49,4 +49,4 @@ TurboTV là app miễn phí. Nếu thấy hữu ích, ủng hộ nhà phát tri�
 
 ## English summary
 
-TurboTV is a YouTube app for old iPhones and iPads (iOS 5 and up) — 1080p playback, mini player, picture-in-picture, background audio, sleep timer, Google sign-in, 10 languages. Add this source in Cydia, Sileo or Zebra: `https://twosix11d.github.io/turboasi4n/` — then install TurboTV 1.17.10. Free app; donations via [paypal.me/turboasi4n](https://paypal.me/turboasi4n) or the VietQR code above.
+TurboTV is a YouTube app for old iPhones and iPads (iOS 5 and up) — 1080p playback, mini player, picture-in-picture, background audio, sleep timer, Google sign-in, 10 languages. Add this source in Cydia, Sileo or Zebra: `https://twosix11d.github.io/turboasi4n/` — then install TurboTV 1.17.29. Free app; donations via [paypal.me/turboasi4n](https://paypal.me/turboasi4n) or the VietQR code above.
