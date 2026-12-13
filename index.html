@@ -1,50 +1,96 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TurboAsi4n — Turbo cho máy cũ</title>
+<title>TurboAsi4n — Máy cũ sống lại</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,Helvetica,Arial,sans-serif;background:#0f0f0f;color:#fff;min-height:100vh;background-image:radial-gradient(900px 420px at 85% -80px,rgba(57,255,20,.22),transparent 60%),radial-gradient(700px 380px at -10% 30%,rgba(255,0,0,.14),transparent 60%)}
-.wrap{max-width:780px;margin:0 auto;padding:44px 18px 60px}
-.logo{display:flex;align-items:center;gap:16px}
-.tmark{width:74px;height:74px;border-radius:18px;background:linear-gradient(145deg,#39ff14,#00c853);display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:900;color:#061206;position:relative;box-shadow:0 0 34px rgba(57,255,20,.45)}
-.tmark:after{content:"⚡";position:absolute;top:-14px;right:-10px;font-size:30px;filter:drop-shadow(0 0 8px #39ff14)}
-h1{font-size:46px;margin:0;letter-spacing:-1.5px;font-style:italic}h1 span{color:#39ff14;text-shadow:0 0 18px rgba(57,255,20,.65)}
-.sub{opacity:.88;line-height:1.65;font-size:17px}
-.card{background:#1a1a1a;border:1px solid #2c2c2c;border-radius:20px;padding:22px;margin:18px 0;box-shadow:0 18px 44px rgba(0,0,0,.5)}
-.card.hot{border-color:rgba(57,255,20,.55);box-shadow:0 0 0 1px rgba(57,255,20,.25),0 18px 44px rgba(0,0,0,.5)}
-.card h2{margin:0 0 6px;font-size:26px}.ver{display:inline-block;background:#39ff14;color:#061206;border-radius:999px;padding:2px 11px;font-size:13px;font-weight:800;vertical-align:middle}
-.ver.red{background:#ff0000;color:#fff}
-.tag{display:inline-block;border:1px solid #3a3a3a;color:#cfcfcf;border-radius:999px;padding:3px 10px;font-size:13px;margin:3px 4px 0 0}
-.btn{display:inline-block;background:#39ff14;color:#061206!important;text-decoration:none;font-weight:800;padding:13px 19px;border-radius:12px;margin:7px 7px 0 0;box-shadow:0 0 20px rgba(57,255,20,.35)}
-.btn.alt{background:#fff;color:#111!important;box-shadow:none}.btn.zebra{background:#5e35b1;color:#fff!important;box-shadow:none}
-code{background:#000;border:1px solid #333;color:#39ff14;padding:11px 12px;border-radius:12px;display:block;word-break:break-all;margin:12px 0;font-size:15px}
-ol{line-height:1.75;color:#e8e8e8}.qr{width:220px;height:220px;display:block;margin:12px auto;border-radius:14px;background:#fff;padding:8px}
-a{color:#39ff14}.foot{opacity:.75;font-size:14px;text-align:center;margin-top:28px;line-height:1.65}
-.speed{height:5px;border-radius:99px;background:linear-gradient(90deg,#ff0000,#ffe082,#39ff14);margin:20px 0 4px;box-shadow:0 0 16px rgba(57,255,20,.4)}
-</style></head><body><div class="wrap">
-<div class="logo"><div class="tmark">T</div><h1>TURBO<span>ASI4N</span></h1></div>
-<div class="speed"></div>
-<p class="sub">⚡ Repo chính thức cho iPhone/iPad cũ — iPad mini 1, mini 2, iPhone 4s trở lên. Máy cũ, chạy như turbo. Cài bằng <b>Cydia / Sileo / Zebra</b>, cùng một địa chỉ source.</p>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--neon:#2f9bff;--neon2:#67e8ff;--red:#ff2e4d;--bg:#050b18;--card:rgba(255,255,255,.055);--line:rgba(255,255,255,.11);--mut:#a7b0ba}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:var(--bg);color:#f5f7f8;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(760px 460px at 82% -6%,rgba(47,155,255,.24),transparent 62%),radial-gradient(640px 420px at -8% 26%,rgba(103,232,255,.15),transparent 60%),radial-gradient(520px 340px at 108% 72%,rgba(255,46,77,.13),transparent 60%);pointer-events:none}
+body:after{content:"";position:fixed;inset:0;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(#000 0,transparent 72%);pointer-events:none}
+.wrap{position:relative;max-width:1080px;margin:auto;padding:26px 20px 64px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:13px;font-weight:900;letter-spacing:.4px}
+.mark{width:52px;height:52px;border-radius:16px;background:linear-gradient(145deg,#7dd3fc,#1d7bff 55%,#075fe8);display:grid;place-items:center;font-size:34px;font-weight:1000;color:#fff;position:relative;box-shadow:0 12px 34px rgba(47,155,255,.34),inset 0 1px 0 rgba(255,255,255,.65)}
+.mark:after{content:"⚡";position:absolute;right:-11px;top:-13px;font-size:24px;filter:drop-shadow(0 4px 10px rgba(47,155,255,.7))}
+.brand small{display:block;color:var(--mut);font-weight:600;letter-spacing:0;margin-top:2px}
+.navbtn{color:#fff;background:var(--neon);text-decoration:none;font-weight:850;padding:11px 17px;border-radius:999px;box-shadow:0 10px 28px rgba(47,155,255,.28)}
+.hero{display:grid;grid-template-columns:1.18fr .82fr;gap:42px;align-items:center;padding:72px 0 54px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(47,155,255,.4);background:rgba(47,155,255,.09);color:#bfdbfe;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:750}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--neon);box-shadow:0 0 14px var(--neon)}
+h1{font-size:clamp(48px,7vw,82px);line-height:.98;letter-spacing:-3px;margin:22px 0 18px}
+h1 .grad{background:linear-gradient(92deg,#fff 8%,#93c5fd 42%,var(--neon2) 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:#c7cfd6;font-size:19px;line-height:1.68;max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:850;padding:15px 21px;border-radius:15px;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:linear-gradient(135deg,#38bdf8,#1d7bff);color:#fff;box-shadow:0 16px 38px rgba(47,155,255,.3)}
+.btn.ghost{background:rgba(255,255,255,.07);border:1px solid var(--line);color:#fff}
+.stats{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap}
+.stat b{font-size:24px;display:block}.stat span{color:var(--mut);font-size:13px}
+.phonewrap{display:flex;justify-content:center;perspective:900px}
+.phone{width:min(320px,84vw);aspect-ratio:9/18.7;border-radius:46px;padding:13px;background:linear-gradient(160deg,#3a424b,#0c0f13 42%,#252c34);box-shadow:0 44px 90px rgba(0,0,0,.62),0 0 0 1px rgba(255,255,255,.12),0 0 70px rgba(47,155,255,.13);transform:rotateY(-9deg) rotateX(3deg)}
+.screen{height:100%;border-radius:36px;overflow:hidden;background:linear-gradient(180deg,#0a1a33,#07101f 46%,#0d1b30);padding:24px 18px;position:relative}
+.screen:before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:rgba(47,155,255,.22);filter:blur(38px);right:-70px;top:-45px}
+.notch{width:92px;height:22px;background:#050708;border-radius:999px;margin:-8px auto 24px;position:relative}
+.screen h3{font-size:27px;letter-spacing:-.8px;position:relative}.screen p{color:var(--mut);font-size:13px;line-height:1.55;margin:7px 0 20px;position:relative}
+.app{display:flex;gap:13px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:14px;margin:11px 0;position:relative;backdrop-filter:blur(12px)}
+.icon{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:27px;font-weight:1000;flex:none;overflow:hidden}.icon img{width:100%;height:100%;object-fit:cover;display:block}
+.icon.z{background:linear-gradient(145deg,#35b6ff,#075fe8);color:#fff;box-shadow:0 10px 24px rgba(0,119,255,.35)}
+.icon.tv{background:linear-gradient(145deg,#ff5268,#d90024);color:#fff;box-shadow:0 10px 24px rgba(255,46,77,.32)}
+.app b{display:block}.app span{color:var(--mut);font-size:12px}.get{margin-left:auto;background:rgba(47,155,255,.16);color:#93c5fd;font-size:12px;font-weight:900;padding:7px 11px;border-radius:999px}
+.section{margin-top:26px}
+.kicker{color:var(--neon);font-weight:900;letter-spacing:2.2px;font-size:12px;text-transform:uppercase}
+h2{font-size:clamp(31px,4vw,44px);letter-spacing:-1.4px;margin:9px 0 22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.032));border:1px solid var(--line);border-radius:26px;padding:27px;box-shadow:0 24px 55px rgba(0,0,0,.3);position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent)}
+.cardtop{display:flex;align-items:center;gap:15px;margin-bottom:15px}
+.ver{margin-left:auto;font-size:12px;font-weight:900;border-radius:999px;padding:6px 10px;background:rgba(47,155,255,.14);color:#93c5fd;border:1px solid rgba(47,155,255,.28)}
+.ver.red{background:rgba(255,46,77,.13);color:#ff9aaa;border-color:rgba(255,46,77,.3)}
+.card h3{font-size:27px;letter-spacing:-.7px}.card p{color:#bcc5cd;line-height:1.68}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:19px}.tag{font-size:12.5px;color:#d8dee4;border:1px solid var(--line);background:rgba(255,255,255,.045);padding:7px 10px;border-radius:999px}
+.install{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:stretch}
+code{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#04070a;border:1px solid rgba(47,155,255,.28);color:#93c5fd;border-radius:16px;padding:16px;font-size:14px;word-break:break-all;margin:17px 0}
+.steps{display:grid;gap:13px;margin-top:6px}.step{display:flex;gap:13px;color:#cbd3da;line-height:1.55}.num{width:29px;height:29px;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(47,155,255,.14);color:#93c5fd;font-weight:900;border:1px solid rgba(47,155,255,.3)}
+.managers{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:20px}
+.manager{text-align:center;text-decoration:none;color:#fff;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:17px;padding:16px 8px;font-weight:850}.manager span{display:block;font-size:25px;margin-bottom:5px}
+.donate{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;background:linear-gradient(135deg,rgba(47,155,255,.13),rgba(103,232,255,.06) 55%,rgba(255,46,77,.09));border:1px solid rgba(47,155,255,.25);border-radius:28px;padding:30px;margin-top:18px}
+.qr{width:178px;height:178px;object-fit:contain;background:#fff;border-radius:20px;padding:9px;box-shadow:0 20px 44px rgba(0,0,0,.35)}
+a{color:#93c5fd}.foot{text-align:center;color:#7f8993;font-size:13.5px;line-height:1.7;margin-top:42px}
+@media(max-width:760px){.hero,.grid,.install{grid-template-columns:1fr}.hero{padding-top:48px}.phone{transform:none}.donate{grid-template-columns:1fr;text-align:center}.qr{margin:auto}.navbtn{display:none}h1{letter-spacing:-2px}}
+</style></head><body><main class="wrap">
+<nav><div class="brand"><div class="mark">T</div><div>TURBOASI4N<small>Repo cho iPhone / iPad cũ</small></div></div><a class="navbtn" href="#cai">Thêm repo ⚡</a></nav>
 
-<div class="card hot"><h2>Zalegacy <span class="ver">2.3.44</span></h2>
-<p>Zalo cho máy iOS cũ: đăng nhập QR di động/PC, nhắn tin, gọi thoại và video, emoji/sticker. Cài đè giữ nguyên đăng nhập và dữ liệu.</p>
-<span class="tag">Gọi thoại/video</span><span class="tag">QR di động + PC</span><span class="tag">iOS 5+</span></div>
+<section class="hero"><div>
+<span class="pill"><span class="dot"></span> Repo chính thức · iOS 5+</span>
+<h1>Máy cũ<br><span class="grad">sống lại.</span><br>Chạy như turbo.</h1>
+<p class="lead">Zalo và YouTube cho iPad mini, iPhone 4s cùng những chiếc máy tưởng đã nghỉ hưu. Cài gọn qua Cydia, Sileo hoặc Zebra — một địa chỉ source duy nhất.</p>
+<div class="cta"><a class="btn primary" href="#cai">⚡ Thêm repo ngay</a><a class="btn ghost" href="#app">Xem ứng dụng ↓</a></div>
+<div class="stats"><div class="stat"><b>iOS 5+</b><span>Máy cũ vẫn chạy</span></div><div class="stat"><b>1080p</b><span>YouTube sắc nét</span></div><div class="stat"><b>0đ</b><span>Miễn phí sử dụng</span></div></div>
+</div>
+<div class="phonewrap"><div class="phone"><div class="screen"><div class="notch"></div><h3>Turbo Store</h3><p>Ứng dụng dành riêng cho máy cũ, tối ưu nhẹ và mượt.</p>
+<div class="app"><div class="icon z"><img src="icon-zalegacy.png" alt="Icon Zalegacy"></div><div><b>Zalegacy</b><span>Nhắn tin · Gọi thoại/video</span></div><span class="get">2.3.44</span></div>
+<div class="app"><div class="icon tv"><img src="icon-turbotv.png" alt="Icon TurboTV"></div><div><b>TurboTV</b><span>YouTube 1080p · Shorts</span></div><span class="get">1.17.29</span></div>
+<div class="app"><div class="icon" style="background:linear-gradient(145deg,#38bdf8,#1d7bff);color:#fff">⚡</div><div><b>Cài đè giữ dữ liệu</b><span>Đăng nhập vẫn nguyên</span></div></div>
+</div></div></div></section>
 
-<div class="card"><h2>TurboTV <span class="ver red">1.17.29</span></h2>
-<p>YouTube 1080p cho máy cũ: Shorts, live, mini player, PiP, phát nền, tải xem offline, 11 theme, 10 ngôn ngữ.</p>
-<span class="tag">1080p</span><span class="tag">Shorts</span><span class="tag">Tải offline</span><span class="tag">Không quảng cáo</span></div>
+<section class="section" id="app"><div class="kicker">Ứng dụng</div><h2>Hai app, một cú chạm.</h2><div class="grid">
+<article class="card"><div class="cardtop"><div class="icon z"><img src="icon-zalegacy.png" alt="Icon Zalegacy"></div><h3>Zalegacy</h3><span class="ver">2.3.44</span></div><p>Zalo cho máy iOS cũ: đăng nhập QR di động/PC, nhắn tin, gọi thoại và video, emoji/sticker. Cài đè giữ nguyên đăng nhập cùng dữ liệu.</p><div class="tags"><span class="tag">📞 Gọi thoại/video</span><span class="tag">▦ QR di động + PC</span><span class="tag">☺ Emoji / Sticker</span><span class="tag">iOS 5+</span></div></article>
+<article class="card"><div class="cardtop"><div class="icon tv"><img src="icon-turbotv.png" alt="Icon TurboTV"></div><h3>TurboTV</h3><span class="ver red">1.17.29</span></div><p>YouTube 1080p cho máy cũ: Shorts, live, mini player, PiP, phát nền, tải xem offline, 11 theme và 10 ngôn ngữ.</p><div class="tags"><span class="tag">1080p</span><span class="tag">Shorts</span><span class="tag">⬇ Tải offline</span><span class="tag">Không quảng cáo</span></div></article>
+</div></section>
 
-<div class="card"><h2>Thêm repo ⚡</h2>
-<code>https://twosix11d.github.io/turboasi4n/</code>
-<a class="btn" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://twosix11d.github.io/turboasi4n/">Thêm vào Cydia</a>
-<a class="btn alt" href="sileo://source/https://twosix11d.github.io/turboasi4n/">Thêm vào Sileo</a>
-<a class="btn zebra" href="zbra://sources/add/https://twosix11d.github.io/turboasi4n/">Thêm vào Zebra</a>
-<ol><li>Mở Cydia/Sileo/Zebra → Sources → Add.</li><li>Dán địa chỉ trên (có dấu / cuối).</li><li>Refresh xong tìm <b>Zalegacy</b> hoặc <b>TurboTV</b> rồi cài.</li></ol>
-<p>Nếu máy báo hết chỗ phân vùng hệ thống, gỡ bớt theme/font/tweak không dùng rồi cài lại.</p></div>
+<section class="section"><div class="kicker">Cập nhật</div><h2>Bản mới nhất.</h2><div class="grid">
+<article class="card"><div class="cardtop"><div class="icon z"><img src="icon-zalegacy.png" alt="Icon Zalegacy"></div><h3>Zalegacy 2.3.44</h3></div><p>Update tính năng, fix lỗi.</p></article>
+<article class="card"><div class="cardtop"><div class="icon tv"><img src="icon-turbotv.png" alt="Icon TurboTV"></div><h3>TurboTV 1.17.29</h3></div><p>Update tính năng, fix lỗi.</p></article>
+</div></section>
 
-<div class="card"><h2>Ủng hộ ❤️</h2>
-<p>App miễn phí. Thấy hữu ích, ủng hộ tác giả qua VietQR hoặc <a href="https://paypal.me/turboasi4n">paypal.me/turboasi4n</a>.</p>
-<img class="qr" src="vietqr.png" alt="VietQR ủng hộ"></div>
+<section class="section" id="cai"><div class="kicker">Cài đặt</div><h2>Thêm repo trong 30 giây.</h2><div class="install">
+<article class="card"><h3>Địa chỉ source</h3><code>https://twosix11d.github.io/turboasi4n/<span>⧉</span></code><div class="steps"><div class="step"><span class="num">1</span><span>Mở Cydia / Sileo / Zebra → <b>Sources</b> → <b>Add</b>.</span></div><div class="step"><span class="num">2</span><span>Dán địa chỉ trên, nhớ dấu <b>/</b> ở cuối.</span></div><div class="step"><span class="num">3</span><span>Refresh xong tìm <b>Zalegacy</b> hoặc <b>TurboTV</b> rồi cài.</span></div></div></article>
+<article class="card"><h3>Chọn trình quản lý</h3><p>Chạm một nút, source tự thêm vào máy.</p><div class="managers"><a class="manager" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://twosix11d.github.io/turboasi4n/"><span>🟤</span>Cydia</a><a class="manager" href="sileo://source/https://twosix11d.github.io/turboasi4n/"><span>🔵</span>Sileo</a><a class="manager" href="zbra://sources/add/https://twosix11d.github.io/turboasi4n/"><span>🟣</span>Zebra</a></div><p style="margin-top:19px;font-size:14px">Máy báo hết chỗ phân vùng hệ thống? Gỡ bớt theme, font hoặc tweak không dùng rồi cài lại.</p></article>
+</div></section>
 
-<p class="foot">⚡ TurboAsi4n · Máy cũ sống lại, chạy như turbo · Cảm ơn bà con đã dùng và ủng hộ.</p>
-</div></body></html>
+<section class="donate"><div><div class="kicker">Ủng hộ tác giả</div><h2 style="margin-bottom:10px">App miễn phí.<br>Cà phê thì không. ☕</h2><p style="color:#c7cfd6;line-height:1.68">Thấy hữu ích, quét VietQR hoặc ủng hộ qua <a href="https://paypal.me/turboasi4n">paypal.me/turboasi4n</a>. Mỗi ly cà phê là thêm động lực giữ máy cũ sống lâu hơn.</p></div><img class="qr" src="vietqr.png" alt="VietQR ủng hộ"></section>
+
+<p class="foot">⚡ TurboAsi4n · Máy cũ sống lại, chạy như turbo<br>Cảm ơn bà con đã dùng và ủng hộ.</p>
+</main></body></html>
