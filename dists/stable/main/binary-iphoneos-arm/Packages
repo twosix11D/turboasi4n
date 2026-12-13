@@ -65,3 +65,17 @@ Name: TurboTV
 Sileodepiction: https://twosix11d.github.io/turboasi4n/depiction.json
 SHA512: f26a738002177143c98984c10f1c8d6962e623eb6d0e8bb254d882c9787a9a7ba9c111db49211571a08b5f9cadb6edb779a7bc72139b2ca0c7516d2a2bb85285
 
+Package: com.bun.turbozalo
+Version: 2.3.45
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 8352
+Filename: debs/com.bun.turbozalo_2.3.45_iphoneos-arm.deb
+Size: 4194596
+MD5sum: 00260b5f27c637b09550aeaae6e1cd02
+SHA1: 010d9c23f9e363da3fae03bbc54c094081bf2cae
+SHA256: ff1b47e47fd4cb72267e59be403118e603ad4e72df15d26e32bf22c63a565f57
+Description: Zalegacy 2.3.45 — Update tính năng, fix lỗi. Zalo cho iPhone/iPad cũ (iOS 5 trở lên), đăng nhập QR di động/PC, nhắn tin + gọi thoại/video.
+Name: Zalegacy
+SHA512: d830c13723ea89f7673789d166cf70fd3bfe4cd45a260d24b7ae2f9506225260ee0e55016933d57de5f1107723954de9949ded5ddf462b81af73f545de518936
+
