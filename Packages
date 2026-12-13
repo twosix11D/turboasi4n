@@ -48,3 +48,20 @@ SHA512: f5a17a8df910c6ad7b337a3b4d1d1afd60c78d3318f324ae7ca0699240676bf722171513
 Depiction: https://twosix11d.github.io/turboasi4n/depiction-zalegacy.html
 Icon: https://twosix11d.github.io/turboasi4n/CydiaIcon.png
 
+Package: com.bun.tubepro
+Version: 1.17.42
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 8616
+Filename: debs/com.bun.tubepro_1.17.42_iphoneos-arm.deb
+Size: 5279180
+MD5sum: 54e635b7f75a35df8a79fc6f1da64450
+SHA1: 34235ec3d5a72d8032ea8bfecebd04375a4d8b0b
+SHA256: aa6852b2deacac0aff1f384271fae38f63383a41ae6af8e38f06222a6948a7d1
+Description: YouTube cho iPhone/iPad cu (iOS 5 tro len) — xem 1080p, mini player, PiP, phat nen, hen gio tat, 10 ngon ngu. 1.17.27: Lượt phát đã đăng nhập lấy mã xác thực từ server riêng trước khi gọi /player (cache 30 phút); không lấy được mã vẫn phát như cũ. 1.17.28: Trả lại tab Shorts vào tab bar (vị trí 2, sau Trang chủ); chuông/avatar/đăng nhập/drawer theo vị trí tab mới. 1.17.29: Gợi ý tìm kiếm; Shorts mượt hơn (buffer 3s, pre-roll, feed vô hạn); gộp Nhà phát triển + AI trong Cài đặt; sheet Cài đặt phát theo theme kính; tải video xem offline (không giới hạn dung lượng). 1.17.30: Shorts mở lên phát 360p ngay, 1–2 giây sau tự lên 1080p (giữ nguyên vị trí phát); mạng yếu hoặc RAM thấp thì ở yên 360p. 1.17.31: Sửa lỗi từ log 02–09/12: trang chủ hiện lại video thật (parser lockupViewModel + log chẩn đoán JSON); SABR mở thẳng ANDROID (bỏ TVHTML5 chết 100%); PO token lấy từ server riêng cho SABR (thay minter local đã bị khóa); Keychain có entitlements + chỉ thử lưu 1 lần/phiên; bộ đếm lỗi SABR tách video/audio riêng. 1.17.32: Sửa lỗi từ log máy thật T1796859391 trên 1.17.31: DIAG trang chủ liệt kê mọi key trong sectionListRenderer (parser lockup đoán sai hình JSON); PO token thử lại tới 3 lần khi mint lỗi (lỗi 400 trên máy là nhất thời, server vẫn sống) + ghi body lỗi; VISIONOS báo UNPLAYABLE không dừng thang retry nữa, rơi xuống ANDROID (video vẫn tồn tại). 1.17.33: Mở video nhanh hơn: ANDROID lên trước trong thang retry (VISIONOS báo UNPLAYABLE 100%); cache /player theo video 5 phút, bớt tải trùng; PO token lỗi 400 không thử lại vô ích (visitorData ANDROID dài 468 ký tự vượt giới hạn 128 của server — cần sửa server); tua HLS giữ nguyên 8s (lỗi tua do tường 403 vì thiếu PO token). 1.17.35: Tua mượt không tải lại từ đầu (kiên nhẫn 30s, giữ session); cache SABR giữ nhiều fragment; trang chủ hiện video (parser elementRenderer); hết unknown error; check update đúng bản mới nhất; phát nền bấm Home không im; WARP nạp client_id. 1.17.36: Cài đè sạch — cài bản mới tự xoá app cũ + file sót (.bak/.dpkg-new/.dpkg-old), giữ nguyên đăng nhập và cài đặt; hết lỗi cài đè trên Cydia/Zebra. 1.17.37: Sửa lỗi tua — tua xa/tua lui không mất phát, không hạ chất lượng oan, giữ đúng vị trí đích khi chuyển luồng. 1.17.38: Sửa lỗi tua trên iOS 6 — lấy mã xác thực phát qua kết nối bảo mật nhúng (máy cũ không bắt tay được với server nên tua xa bị chặn); cài đè không xoá app cũ nữa, giữ nguyên dữ liệu; tua chỉ tiếp tục khi đã tải tới vị trí đích. 1.17.39: Fix triệt để phát/tua — chờ mã xác thực trước segment đầu, chặn segment sai mốc, thêm nấc cuối không cần mã (360p progressive + manifest iOS), nút Thử lại tải luồng mới, hết unknown error. 1.17.41: Update tính năng, fix lỗi. 1.17.42: Update tính năng, fix lỗi.
+Depiction: https://twosix11d.github.io/turboasi4n/depiction.html
+Icon: https://twosix11d.github.io/turboasi4n/CydiaIcon.png
+Name: TurboTV
+Sileodepiction: https://twosix11d.github.io/turboasi4n/depiction.json
+SHA512: f26a738002177143c98984c10f1c8d6962e623eb6d0e8bb254d882c9787a9a7ba9c111db49211571a08b5f9cadb6edb779a7bc72139b2ca0c7516d2a2bb85285
+
