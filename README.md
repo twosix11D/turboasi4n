@@ -14,20 +14,13 @@ https://twosix11d.github.io/turboasi4n/
 - **Sileo:** Sources → dấu `+`, dán URL → Add Source, rồi Refresh.
 - **Zebra:** Sources → Add, dán URL → Add.
 
-Rồi vào repo **TurboTV** và cài **TurboTV 1.17.29**.
-
-## Tải trực tiếp file .deb
-
-[debs/com.bun.tubepro_1.17.29_iphoneos-arm.deb](debs/com.bun.tubepro_1.17.29_iphoneos-arm.deb) (3930274 byte, MD5 `b18b83217e448b1e49c8d5fe2abb9099`)
-
-Chép file .deb sang iPad rồi mở bằng Filza → Cài đặt → Respring.
-
-Nếu cài bằng lệnh `dpkg -i` mà icon chưa hiện thì respring 1 lần.
+Rồi tìm **Zalegacy 2.3.44** hoặc **TurboTV 1.17.29** và cài.
 
 ## Phiên bản hiện có
 
 | Gói | Phiên bản | Có gì mới |
 |---|---|---|
+| com.bun.turbozalo (Zalegacy) | 2.3.44 | Zalo cho máy cũ, gọi thoại/video, QR ủng hộ sau cuộc gọi. |
 | com.bun.tubepro (TurboTV) | 1.17.29 | Gợi ý tìm kiếm; Shorts mượt hơn; tải video xem offline (không giới hạn dung lượng); mục Nhà phát triển + AI gọn vào 1 màn con; sheet Cài đặt phát theo theme sáng/tối; server mã PO token (1.17.27); đăng nhập QR + đồng bộ tài khoản (1.17.25); tab Shorts trở lại tab bar (1.17.28). |
 
 Các bản trước: 1.17.10 (hết xoay mãi không phát video; sửa lỗi cài đặt trên Cydia; icon app hiện lại trên màn hình chính sau khi cài; sửa nút răng cưa mất tác dụng; gợi ý video liên quan lên ngay dưới video; chống văng trên máy cũ 32-bit); 1.17.9 (sửa lỗi cài đặt trên Cydia; icon hiện lại trên màn hình chính sau khi cài); 1.17.8 (sửa nút răng cưa mất tác dụng; gợi ý video liên quan lên ngay dưới video; chống văng trên máy cũ 32-bit); 1.17.5 (sửa lỗi lúc xem được lúc báo lỗi; đăng nhập Google hết im lặng; menu phát, màn Cài đặt riêng, vuốt xuống thu nhỏ video, nhấn giữ phát nhanh 2x, Shorts tải nhanh hơn, mini player thẻ nổi); 1.17.4 (dùng được trên iPhone/iPod touch); 1.17.3 (sửa lỗi lúc xem được lúc báo lỗi; sửa phát nền im khi bấm Home); 1.17.2 (Back thu nhỏ mini player; lặp lại video; bấm Home tự vào hình trong hình); 1.17.1 (thêm mục ủng hộ); 1.17 (live 1080p, mở trang kênh, hẹn giờ tắt video, 10 ngôn ngữ).

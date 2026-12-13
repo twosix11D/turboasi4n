@@ -1,67 +1,40 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TurboTV — Cydia / Sileo / Zebra Repo</title>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TurboAsi4n — Repo iOS cũ</title>
 <style>
-body{font-family:-apple-system,Helvetica,Arial,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;color:#222;line-height:1.6}
-h1{color:#00BFFF} h2{color:#00BFFF} a{color:#0077cc} code{background:#f0f0f0;padding:2px 6px;border-radius:4px;word-break:break-all}
-.btn{display:inline-block;background:#00BFFF;color:#fff!important;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:bold;margin:8px 4px 8px 0}
-.warn{background:#fff8e1;border:1px solid #ffe082;border-radius:8px;padding:10px 12px}
-.qr{display:block;margin:12px auto;width:240px;height:240px}
-</style>
-</head>
-<body>
-<h1>TurboTV — Repo</h1>
-<p>Repo chính thức của <b>TurboTV</b> — app xem YouTube 1080p cho iPhone/iPad cũ (từ iOS 5 trở lên): iPad mini 1, iPad mini 2, iPhone và iPod touch. Dùng được với <b>Cydia, Sileo và Zebra</b> (cùng 1 URL source).</p>
-<p>Phiên bản hiện có: <b>TurboTV 1.17.29</b> (com.bun.tubepro) — Gợi ý tìm kiếm; Shorts mượt hơn; tải video xem offline (không giới hạn dung lượng); mục Nhà phát triển + AI gọn vào 1 màn con; sheet Cài đặt phát theo theme sáng/tối.</p>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,Helvetica,Arial,sans-serif;background:linear-gradient(160deg,#06121f,#0b63e5 55%,#00bfff);color:#fff;min-height:100vh}
+.wrap{max-width:760px;margin:0 auto;padding:40px 18px 56px}
+.logo{font-size:44px;font-weight:800;letter-spacing:-1px}.logo span{color:#ffe082}
+.sub{opacity:.92;line-height:1.6}
+.card{background:rgba(255,255,255,.96);color:#16202b;border-radius:20px;padding:22px;margin:18px 0;box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.card h2{margin:0 0 6px}.ver{display:inline-block;background:#0b63e5;color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}
+.btn{display:inline-block;background:#0b63e5;color:#fff!important;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px;margin:6px 6px 0 0}
+.btn.alt{background:#111}.btn.zebra{background:#5e35b1}
+code{background:#eef4fb;color:#0b3d91;padding:8px 10px;border-radius:10px;display:block;word-break:break-all;margin:12px 0}
+ol{line-height:1.7}.qr{width:220px;height:220px;display:block;margin:12px auto;border-radius:14px}
+.foot{opacity:.85;font-size:14px;text-align:center;margin-top:26px;line-height:1.6}
+</style></head><body><div class="wrap">
+<div class="logo">Turbo<span>Asi4n</span></div>
+<p class="sub">Repo chính thức cho iPhone/iPad cũ — iPad mini 1, mini 2, iPhone 4s trở lên. Cài bằng <b>Cydia / Sileo / Zebra</b>, cùng một địa chỉ source.</p>
 
-<div class="warn"><b>Nhập đúng URL này</b> (có dấu <code>/</code> cuối, KHÔNG phải link github.com):<br><code>https://twosix11d.github.io/turboasi4n/</code></div>
+<div class="card"><h2>Zalegacy <span class="ver">2.3.44</span></h2>
+<p>Zalo cho máy iOS cũ: đăng nhập QR di động/PC, nhắn tin, gọi thoại và video, emoji/sticker. Cài đè giữ nguyên đăng nhập và dữ liệu.</p></div>
 
-<h2>Thêm repo vào Cydia</h2>
+<div class="card"><h2>TurboTV <span class="ver">1.17.29</span></h2>
+<p>YouTube 1080p cho máy cũ: Shorts, live, mini player, PiP, phát nền, tải xem offline, 11 theme, 10 ngôn ngữ.</p></div>
+
+<div class="card"><h2>Thêm repo</h2>
+<code>https://twosix11d.github.io/turboasi4n/</code>
 <a class="btn" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://twosix11d.github.io/turboasi4n/">Thêm vào Cydia</a>
-<p>Hoặc thêm tay:</p>
-<ol>
-<li>Mở <b>Cydia</b> → tab <b>Sources</b> → <b>Edit</b> → <b>Add</b>.</li>
-<li>Dán URL này rồi bấm <b>Add Source</b>:
-<br><code>https://twosix11d.github.io/turboasi4n/</code></li>
-<li>Chờ Cydia tải xong, vào repo <b>TurboTV</b> → cài <b>TurboTV 1.17.29</b>.</li>
-</ol>
+<a class="btn alt" href="sileo://source/https://twosix11d.github.io/turboasi4n/">Thêm vào Sileo</a>
+<a class="btn zebra" href="zbra://sources/add/https://twosix11d.github.io/turboasi4n/">Thêm vào Zebra</a>
+<ol><li>Mở Cydia/Sileo/Zebra → Sources → Add.</li><li>Dán địa chỉ trên (có dấu / cuối).</li><li>Refresh xong tìm <b>Zalegacy</b> hoặc <b>TurboTV</b> rồi cài.</li></ol>
+<p>Nếu máy báo hết chỗ phân vùng hệ thống, gỡ bớt theme/font/tweak không dùng rồi cài lại.</p></div>
 
-<h2>Thêm repo vào Sileo</h2>
-<a class="btn" href="sileo://source/https://twosix11d.github.io/turboasi4n/">Thêm vào Sileo</a>
-<p>Hoặc thêm tay:</p>
-<ol>
-<li>Mở <b>Sileo</b> → tab <b>Sources</b> → bấm dấu <b>+</b> (góc trên).</li>
-<li>Dán URL này rồi bấm <b>Add Source</b>:
-<br><code>https://twosix11d.github.io/turboasi4n/</code></li>
-<li>Chờ Sileo <b>Refresh</b> xong, tìm <b>TurboTV</b> → cài bản <b>1.17.29</b>.</li>
-</ol>
+<div class="card"><h2>Ủng hộ</h2>
+<p>App miễn phí. Thấy hữu ích, ủng hộ tác giả qua VietQR hoặc <a href="https://paypal.me/turboasi4n">paypal.me/turboasi4n</a>.</p>
+<img class="qr" src="vietqr.png" alt="VietQR ủng hộ"></div>
 
-<h2>Thêm repo vào Zebra</h2>
-<a class="btn" href="zbra://sources/add/https://twosix11d.github.io/turboasi4n/">Thêm vào Zebra</a>
-<p>Hoặc thêm tay:</p>
-<ol>
-<li>Mở <b>Zebra</b> → tab <b>Sources</b> → <b>Add</b>.</li>
-<li>Dán URL này rồi bấm <b>Add</b>:
-<br><code>https://twosix11d.github.io/turboasi4n/</code></li>
-<li>Chờ Zebra tải xong, tìm <b>TurboTV</b> → cài bản <b>1.17.29</b>.</li>
-</ol>
-
-<h2>Trang mô tả gói</h2>
-<p><a href="depiction.html">depiction.html</a> (Cydia/Zebra) · <a href="depiction.json">depiction.json</a> (Sileo native)</p>
-
-<h2>Tải trực tiếp file .deb</h2>
-<p><a href="debs/com.bun.tubepro_1.17.29_iphoneos-arm.deb">com.bun.tubepro_1.17.29_iphoneos-arm.deb</a> (3930274 byte, MD5 <code>b18b83217e448b1e49c8d5fe2abb9099</code>)</p>
-<p>Chép file .deb sang iPad rồi mở bằng Filza → Cài đặt → Respring.</p>
-<p><small>Nếu cài bằng lệnh <code>dpkg -i</code> mà icon chưa hiện thì respring 1 lần.</small></p>
-
-<h2>Ủng hộ / Donate</h2>
-<p>TurboTV là app miễn phí. Nếu thấy hữu ích, ủng hộ nhà phát triển qua PayPal hoặc quét mã VietQR bên dưới.</p>
-<p><a class="btn" href="https://paypal.me/turboasi4n">Ủng hộ qua PayPal</a></p>
-<img class="qr" src="https://twosix11d.github.io/turboasi4n/vietqr.png" alt="Mã VietQR">
-
-<p><small>Repo: <a href="https://twosix11d.github.io/turboasi4n/">twosix11d.github.io/turboasi4n/</a></small></p>
-</body>
-</html>
+<p class="foot">TurboAsi4n · Làm cho máy cũ sống lại · Cảm ơn bà con đã dùng và ủng hộ.</p>
+</div></body></html>

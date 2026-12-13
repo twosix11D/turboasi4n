@@ -32,3 +32,19 @@ Depiction: https://twosix11d.github.io/turboasi4n/depiction.html
 SileoDepiction: https://twosix11d.github.io/turboasi4n/depiction.json
 Icon: https://twosix11d.github.io/turboasi4n/CydiaIcon.png
 
+Package: com.bun.turbozalo
+Version: 2.3.44
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 8352
+Filename: debs/com.bun.turbozalo_2.3.44_iphoneos-arm.deb
+Size: 4193150
+MD5sum: eff30a8848e7a760c1e87a1160489d2c
+SHA1: 6402a961e797fee91fee263c0ea8b6b6827c159b
+SHA256: 8b975edae373719d4f18880cc5cf8a278b12d69dabb09e58228c4b235f80f80f
+Description: Zalegacy 2.3.44 — sau cuoc goi thanh cong hien QR ung ho VietQR/PayPal, nut Da donate/De sau hoan 3 ngay/Khong nhac nua, nho may da donate khong hien lai. Giu fix loan hoi thoai 2.3.42, UI 2.3.40, nhan tin + goi thoai/video duong 2.3.22, cai de giu dang nhap/du lieu. Zalo cho iPhone/iPad cu (iOS 5 tro len), dang nhap QR di dong/PC.
+Name: Zalegacy
+SHA512: f5a17a8df910c6ad7b337a3b4d1d1afd60c78d3318f324ae7ca0699240676bf722171513e2d56ec1990fc8b2852b650fac87c66d47910ac58c2b606d016b66b9
+Depiction: https://twosix11d.github.io/turboasi4n/depiction-zalegacy.html
+Icon: https://twosix11d.github.io/turboasi4n/CydiaIcon.png
+
